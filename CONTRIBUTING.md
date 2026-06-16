@@ -47,7 +47,7 @@ Downloads are saved into a dedicated Beeg folder and everything is processed pri
 
 ## Instruction Manual
 
-To download content from PornHub, follow these simple steps:
+To download content from Beeg, follow these simple steps:
 
 ### Step 1: Copy the URL
 Go to the Beeg website and find the video, audio, or photo you want to download. Copy the URL from your browser's address bar or use the Share feature on the platform to get the link. Paste this URL into the download form and click the Download button.
